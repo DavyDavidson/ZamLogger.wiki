@@ -4,6 +4,6 @@ Functional
 * Notify elevated users when a value is out of range
 
 Nonfunctional
-Optimize for accessibility
-Create a readable and intuitive UI
+* Optimize for accessibility
+* Create a readable and intuitive UI
 
